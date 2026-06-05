@@ -1,0 +1,39 @@
+{
+  "name": "@batthewz/response-ui-tw-merge",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "tailwind-merge configured for the response-ui design system's custom utilities (r1..r6 spacing, semantic colors, h1..h6 and body-1..body-3 text scales). Pairs with @batthewz/response-ui-css.",
+  "sideEffects": false,
+  "files": ["src", "AGENTS.md", "CHANGELOG.md", "README.md", "LICENSE"],
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "bun test",
+    "test:watch": "bun test --watch"
+  },
+  "peerDependencies": {
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^3.0.0"
+  },
+  "devDependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.5.0"
+  },
+  "keywords": ["design-system", "tailwind", "tailwindcss-v4", "tailwind-merge", "clsx", "classnames", "cn"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BatthewZ/response-ui-tw-merge.git"
+  },
+  "homepage": "https://github.com/BatthewZ/response-ui-tw-merge#readme",
+  "bugs": "https://github.com/BatthewZ/response-ui-tw-merge/issues",
+  "author": "BatthewZ"
+}
