@@ -4,6 +4,12 @@ All notable changes to `@batthewz/response-ui-tw-merge` will be documented in th
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Until 1.0.0, breaking changes will bump the **minor** version.
 
+## [0.2.0] — 2026-06-13
+
+### Added
+
+- **Trend + chart colors** to the merge color config so `cn()` de-duplicates them: `trend-up` / `trend-up-bg`, `trend-down` / `trend-down-bg`, and the categorical palette `chart-1`..`chart-5`. Mirrors the new tokens in [`@batthewz/response-ui-css@0.6.0`](../response-ui-css/CHANGELOG.md). Both [`src/index.js`](./src/index.js) and the hand-written [`src/index.d.ts`](./src/index.d.ts) tuple are updated in lockstep.
+
 ## [0.1.0] — 2026-06-05
 
 Initial release.

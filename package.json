@@ -1,6 +1,6 @@
 {
   "name": "@batthewz/response-ui-tw-merge",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "tailwind-merge configured for the response-ui design system's custom utilities (r1..r6 spacing, semantic colors, h1..h6 and body-1..body-3 text scales). Pairs with @batthewz/response-ui-css.",
   "sideEffects": false,
