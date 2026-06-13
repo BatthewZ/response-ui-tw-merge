@@ -13,6 +13,18 @@ describe("cn — design-system tokens only", () => {
     expect(cn("bg-surface-1", "bg-surface-3")).toBe("bg-surface-3");
   });
 
+  test("de-duplicates conflicting trend colors", () => {
+    expect(cn("text-trend-up text-trend-down")).toBe("text-trend-down");
+  });
+
+  test("de-duplicates conflicting chart colors", () => {
+    expect(cn("bg-chart-1 bg-chart-3")).toBe("bg-chart-3");
+  });
+
+  test("keeps trend fg + bg together (no false conflict)", () => {
+    expect(cn("text-trend-up bg-trend-up-bg")).toBe("text-trend-up bg-trend-up-bg");
+  });
+
   test("de-duplicates conflicting text scales", () => {
     expect(cn("text-h1 text-h2")).toBe("text-h2");
     expect(cn("text-body-1", "text-body-3")).toBe("text-body-3");

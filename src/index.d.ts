@@ -42,6 +42,15 @@ export declare const tailwindMergeExtension: {
       "status-warning-bg",
       "status-info",
       "status-info-bg",
+      "trend-up",
+      "trend-up-bg",
+      "trend-down",
+      "trend-down-bg",
+      "chart-1",
+      "chart-2",
+      "chart-3",
+      "chart-4",
+      "chart-5",
     ];
     readonly text: readonly [
       "h1",
