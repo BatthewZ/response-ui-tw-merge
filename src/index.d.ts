@@ -2,6 +2,20 @@ import type { ClassValue } from "clsx";
 import type { ClassNameValue, ConfigExtension } from "tailwind-merge";
 
 /**
+ * Extension accepted by `createCn` / `mergeExtension`.
+ *
+ * Unlike tailwind-merge's own `ConfigExtension` (which nests theme overrides
+ * under `extend`/`override`), this design-system seam takes a TOP-LEVEL `theme`
+ * map of group → token names — the same shape as `tailwindMergeExtension` and
+ * the documented examples. Its arrays are concatenated onto the built-in
+ * design-system tokens. Any other keys (`classGroups`, `conflictingClassGroups`,
+ * `cacheSize`, …) pass straight through to `extendTailwindMerge`.
+ */
+export interface ResponseUiExtension extends Omit<ConfigExtension<string, string>, "extend" | "override"> {
+  theme?: Record<string, readonly string[]>;
+}
+
+/**
  * tailwind-merge extension config that mirrors the token list used by
  * `@batthewz/response-ui-css` (responsive spacing, semantic colors, heading
  * and body text scales).
@@ -42,15 +56,6 @@ export declare const tailwindMergeExtension: {
       "status-warning-bg",
       "status-info",
       "status-info-bg",
-      "trend-up",
-      "trend-up-bg",
-      "trend-down",
-      "trend-down-bg",
-      "chart-1",
-      "chart-2",
-      "chart-3",
-      "chart-4",
-      "chart-5",
     ];
     readonly text: readonly [
       "h1",
@@ -74,8 +79,8 @@ export declare const tailwindMergeExtension: {
  * use this only if you need to feed the merged config into your own
  * `extendTailwindMerge` call.
  */
-export declare function mergeExtension<T extends ConfigExtension<string, string>>(
-  userExtension?: T,
+export declare function mergeExtension(
+  userExtension?: ResponseUiExtension,
 ): ConfigExtension<string, string>;
 
 /**
@@ -94,8 +99,8 @@ export declare function mergeExtension<T extends ConfigExtension<string, string>
  * });
  * ```
  */
-export declare function createCn<T extends ConfigExtension<string, string>>(
-  extension?: T,
+export declare function createCn(
+  extension?: ResponseUiExtension,
 ): (...inputs: ClassValue[]) => string;
 
 /** Pre-configured `tailwind-merge` instance — design-system tokens only. */

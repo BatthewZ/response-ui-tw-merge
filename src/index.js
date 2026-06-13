@@ -5,7 +5,6 @@
  * conflicting classes are correctly de-duplicated by `cn()`:
  *   - responsive spacing scale: r1..r6
  *   - semantic colors: canvas, primary, surface-*, fg-*, status-*, ...
- *   - dashboard colors: trend-up/-down (+ -bg), chart-1..chart-5
  *   - heading + body text scales: h1..h6, body-1..body-3
  *
  * The token list mirrors `@batthewz/response-ui-css`. Keep them in sync when
@@ -86,15 +85,6 @@ export const tailwindMergeExtension = Object.freeze({
       "status-warning-bg",
       "status-info",
       "status-info-bg",
-      "trend-up",
-      "trend-up-bg",
-      "trend-down",
-      "trend-down-bg",
-      "chart-1",
-      "chart-2",
-      "chart-3",
-      "chart-4",
-      "chart-5",
     ]),
     text: Object.freeze(["h1", "h2", "h3", "h4", "h5", "h6", "body-1", "body-2", "body-3"]),
   }),
