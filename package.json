@@ -4,7 +4,7 @@
   "type": "module",
   "description": "tailwind-merge configured for the response-ui design system's custom utilities (r1..r6 spacing, semantic colors, h1..h6 and body-1..body-3 text scales). Pairs with @batthewz/response-ui-css.",
   "sideEffects": false,
-  "files": ["src", "AGENTS.md", "CHANGELOG.md", "README.md", "LICENSE"],
+  "files": ["src", "docs", "AGENTS.md", "CHANGELOG.md", "README.md", "LICENSE"],
   "main": "./src/index.js",
   "module": "./src/index.js",
   "types": "./src/index.d.ts",

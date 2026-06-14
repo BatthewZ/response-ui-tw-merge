@@ -111,6 +111,12 @@ import { twMerge } from "@batthewz/response-ui-tw-merge";
 twMerge("p-r3 p-r5"); // → "p-r5"
 ```
 
+## Extending
+
+Adding your own utilities and need `cn()` to merge them? See
+[docs/extending.md](./docs/extending.md) for the `createCn` / `mergeExtension` workflow and
+how it pairs with generating the utility in your CSS layer.
+
 ## License
 
 MIT

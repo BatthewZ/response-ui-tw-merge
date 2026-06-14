@@ -4,7 +4,7 @@ Machine-readable reference for AI assistants working with this package. Concise,
 
 ## What this package is
 
-The JS-side companion to [`@batthewz/response-ui-css`](../response-ui-css/). It teaches `tailwind-merge` about the design system's custom utility classes so `cn()` can correctly de-duplicate conflicting classes (e.g. `p-r3 p-r5` → `p-r5`).
+The JS-side companion to [`@batthewz/response-ui-css`](https://github.com/BatthewZ/response-ui-css). It teaches `tailwind-merge` about the design system's custom utility classes so `cn()` can correctly de-duplicate conflicting classes (e.g. `p-r3 p-r5` → `p-r5`).
 
 Tiny: ~150 LOC of hand-written JS + hand-written `.d.ts`. No build step. `src/` ships as-is.
 
