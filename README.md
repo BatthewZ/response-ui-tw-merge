@@ -72,6 +72,12 @@ export const cn = createCn({
 
 Then import `cn` from `app/cn` everywhere instead of from the package directly.
 
+> **`theme` here is not a `data-theme` theme.** It is `tailwind-merge`'s own config key,
+> naming the token *namespaces* (`color`, `spacing`, `text`) whose members must be treated
+> as one conflict group. This package knows nothing about visual themes and never needs to:
+> a `data-theme` switch changes what a token resolves to, not which utilities conflict, so
+> one `cn` is correct under every theme.
+
 **Why a factory rather than spread?** The factory **concatenates** your arrays onto the built-ins. With the older spread pattern, customising one theme key (e.g. `color`) while forgetting to spread the others (`spacing`, `text`) silently wiped the built-in awareness for those. With `createCn` that footgun is impossible — every built-in stays known no matter which keys you customise.
 
 You can also pass through `tailwind-merge`'s other config keys (`classGroups`, `conflictingClassGroups`, `cacheSize`, etc.):
