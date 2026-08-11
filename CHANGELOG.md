@@ -4,6 +4,28 @@ All notable changes to `@batthewz/response-ui-tw-merge` will be documented in th
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Until 1.0.0, breaking changes will bump the **minor** version.
 
+## [Unreleased]
+
+### Changed
+
+- README callout distinguishing `tailwind-merge`'s `theme` config key — which names the token *namespaces* (`color`, `spacing`, `text`) whose members conflict — from a `data-theme` visual theme. This package knows nothing about visual themes and never needs to: a `data-theme` switch changes what a token resolves to, not which utilities conflict, so one `cn` is correct under every theme.
+
+## [0.1.3] — 2026-06-21
+
+### Changed
+
+- `tailwind-merge` peer range narrowed from `^3.0.0` to `^3.5.0`, matching the version this package is developed and tested against. Consumers on 3.0–3.4 will see a peer warning and should upgrade.
+
+## [0.1.2] — 2026-06-14
+
+### Added
+
+- [`docs/extending.md`](./docs/extending.md) — the `createCn` / `mergeExtension` workflow for teaching `cn()` about your own utilities, and how that pairs with generating the utility in your CSS layer. Linked from the README.
+
+### Changed
+
+- `docs/` now ships in the published tarball (added to `files`), so the extending guide is readable from `node_modules` without visiting the repo.
+
 ## [0.1.1] — 2026-06-13
 
 ### Fixed
